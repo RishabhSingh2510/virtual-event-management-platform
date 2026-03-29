@@ -131,7 +131,7 @@ src
 
 Clone the repository
 ```
-git clone <your-repo-link>
+git clone https://github.com/RishabhSingh2510/virtual-event-management-platform
 cd virtual-event-management-platform
 ```
 
